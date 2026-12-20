@@ -27,11 +27,11 @@ jobs:
           unzip -q "KrystalisAndroid(1).zip" -d project
 
       - name: Build APK
-        working-directory: project/KrystalisAndroid
+        working-directory: project/KrystalisAndroid(1)
         run: gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Krystalis-APK
-          path: project/KrystalisAndroid/app/build/outputs/apk/debug/app-debug.apk
+          path: project/KrystalisAndroid(1)/app/build/outputs/apk/debug/app-debug.apk
